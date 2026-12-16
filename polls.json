@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:44:35.707Z",
+  "updatedAt": "2026-12-16T05:04:09.460Z",
   "approval": [
     {
       "id": "appdonpro1d2beb69",
@@ -13489,88 +13489,6 @@
       "internal": false,
       "partisan": null,
       "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonyou5w9zyvdp",
-      "poll_type": "approval",
-      "sample_size": 1663,
-      "population": "a",
-      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_EAdEA3C.pdf",
-      "created_at": "2025-11-12",
-      "start_date": "2025-11-07",
-      "end_date": "2025-11-10",
-      "pollster": "YouGov",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 39
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 56
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "The Economist"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonyouc08zfwvv",
-      "poll_type": "approval",
-      "sample_size": 1500,
-      "population": "rv",
-      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_EAdEA3C.pdf",
-      "created_at": "2025-11-12",
-      "start_date": "2025-11-07",
-      "end_date": "2025-11-10",
-      "pollster": "YouGov",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 43
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 55
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "The Economist"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonap-dvl78qkg",
-      "poll_type": "approval",
-      "sample_size": 1143,
-      "population": "a",
-      "url": "https://apnorc.org/wp-content/uploads/2025/11/Nov-Topline-Final.pdf",
-      "created_at": "2025-11-12",
-      "start_date": "2025-11-06",
-      "end_date": "2025-11-10",
-      "pollster": "AP-NORC",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 36
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 62
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
     }
   ],
   "genericBallot": [
@@ -13646,88 +13564,6 @@
         {
           "choice": "Rep",
           "pct": 38
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "The Economist"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202youmsx7p0ic",
-      "poll_type": "generic-ballot",
-      "sample_size": 517,
-      "population": "rv",
-      "url": "https://www.the-downballot.com/p/new-poll-shows-democrats-best-path",
-      "created_at": "2025-11-12",
-      "start_date": "2025-11-07",
-      "end_date": "2025-11-10",
-      "pollster": "YouGov Blue",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 48
-        },
-        {
-          "choice": "Rep",
-          "pct": 45
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202youxfka7cyz",
-      "poll_type": "generic-ballot",
-      "sample_size": 1663,
-      "population": "a",
-      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_EAdEA3C.pdf",
-      "created_at": "2025-11-12",
-      "start_date": "2025-11-07",
-      "end_date": "2025-11-10",
-      "pollster": "YouGov",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 40
-        },
-        {
-          "choice": "Rep",
-          "pct": 34
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "The Economist"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202youfww7v041",
-      "poll_type": "generic-ballot",
-      "sample_size": 1500,
-      "population": "rv",
-      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_EAdEA3C.pdf",
-      "created_at": "2025-11-12",
-      "start_date": "2025-11-07",
-      "end_date": "2025-11-10",
-      "pollster": "YouGov",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 46
-        },
-        {
-          "choice": "Rep",
-          "pct": 39
         }
       ],
       "seat_name": null,
