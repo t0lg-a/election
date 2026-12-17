@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:19:54.665Z",
+  "updatedAt": "2026-12-17T17:14:47.955Z",
   "approval": [
     {
       "id": "appdonpro1d2beb69",
@@ -13463,32 +13463,6 @@
       "internal": false,
       "partisan": null,
       "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonyalhmuv77kn",
-      "poll_type": "approval",
-      "sample_size": 3426,
-      "population": "rv",
-      "url": "https://youthpoll.yale.edu/fall-2025-results",
-      "created_at": "2025-12-08",
-      "start_date": "2025-10-29",
-      "end_date": "2025-11-11",
-      "pollster": "Yale Youth Poll",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 43
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 55
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
     }
   ],
   "genericBallot": [
@@ -14346,32 +14320,6 @@
         {
           "choice": "Rep",
           "pct": 40
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202yal0858bkxy",
-      "poll_type": "generic-ballot",
-      "sample_size": 3426,
-      "population": "rv",
-      "url": "https://youthpoll.yale.edu/fall-2025-results",
-      "created_at": "2025-12-08",
-      "start_date": "2025-10-29",
-      "end_date": "2025-11-11",
-      "pollster": "Yale Youth Poll",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 45
-        },
-        {
-          "choice": "Rep",
-          "pct": 43
         }
       ],
       "seat_name": null,
